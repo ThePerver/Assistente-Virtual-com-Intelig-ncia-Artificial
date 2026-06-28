@@ -1,0 +1,44 @@
+{
+  "topicos": [
+    {
+      "pergunta": "o que é uma variável",
+      "resposta": "Uma variável é um espaço na memória que guarda um valor. Em Python, você cria assim: x = 5. Depois pode usar x em qualquer lugar."
+    },
+    {
+      "pergunta": "como faço um loop em Python",
+      "resposta": "Use 'for' ou 'while'. For é para iterar listas: for item in lista. While é para repetir enquanto uma condição for verdadeira: while x > 0."
+    },
+    {
+      "pergunta": "qual é a diferença entre list e tuple",
+      "resposta": "List é mutável (pode mudar depois de criar), tuple é imutável (não muda). List usa colchetes [], tuple usa parênteses (). Tuple é mais rápida."
+    },
+    {
+      "pergunta": "como defino uma função",
+      "resposta": "Use 'def' seguido do nome. Tipo: def saudacao(nome): return f'Olá {nome}'. Depois chama assim: saudacao('João')."
+    },
+    {
+      "pergunta": "o que é um dicionário",
+      "resposta": "É um conjunto de pares chave-valor. Tipo: pessoa = {'nome': 'João', 'idade': 25}. Acessa com pessoa['nome']."
+    },
+    {
+      "pergunta": "como importo uma biblioteca",
+      "resposta": "Use 'import'. Tipo: import random ou from random import choice. Depois usa as funções da biblioteca."
+    },
+    {
+      "pergunta": "qual a diferença entre == e is",
+      "resposta": "== compara valores (são iguais?), is compara se é o mesmo objeto na memória. Use == na maioria das vezes."
+    },
+    {
+      "pergunta": "como trato erros em Python",
+      "resposta": "Use try/except. Try coloca o código que pode dar erro, except captura o erro. Tipo: try: resultado = 10/0 except ZeroDivisionError: print('erro')."
+    },
+    {
+      "pergunta": "o que é uma list comprehension",
+      "resposta": "Um jeito compacto de criar listas. Tipo: [x*2 for x in range(5)]. É mais rápido e legível que um for normal."
+    },
+    {
+      "pergunta": "como leio um arquivo",
+      "resposta": "Use 'with open'. Tipo: with open('arquivo.txt') as f: conteudo = f.read(). Não precisa fechar, Python faz automaticamente."
+    }
+  ]
+}
